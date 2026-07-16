@@ -1,5 +1,16 @@
+# Course dataset — not redistributed
 Part1-K41/data/veldata.txt
+
+# Generated numerical outputs
 Part1-K41/plots/
-Part1-K41/programs/orchestrator.m
 Part2-Chaos/plots/
+
+# Local orchestration script from the original working setup
+Part1-K41/programs/orchestrator.m
+
+# MATLAB temporary files
 *.asv
+
+# Operating-system files
+.DS_Store
+Thumbs.db
