@@ -170,11 +170,15 @@ The original collaborative repository was maintained by Sofia Sannino:
 
 - [Original repository](https://github.com/sofiasannino/Deterministic-Chaos)
 
-## Attribution and licensing
+## Use and attribution
 
-This repository combines collaborative student work, course-provided starter
-material, an individual report, and selected portfolio figures. No single
-license is asserted for the repository as a whole.
+This repository is published for academic documentation and portfolio
+presentation. It is not released under an open-source license.
 
-See [`NOTICE.md`](NOTICE.md) and [`LICENSES/README.md`](LICENSES/README.md)
-for provenance and licensing details.
+The repository contains collaborative student work and course-provided starter
+material. Its publication does not grant additional permission to reuse,
+redistribute, modify, sublicense, or relicense the contents, except where
+permitted by applicable law or by the relevant rights holders.
+
+See [`NOTICE.md`](NOTICE.md) for detailed authorship and code-provenance
+information.

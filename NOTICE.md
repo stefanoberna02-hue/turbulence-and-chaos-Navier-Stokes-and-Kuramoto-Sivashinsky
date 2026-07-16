@@ -83,24 +83,18 @@ This portfolio version adds:
 - information about the omitted experimental dataset;
 - a clearer public-facing repository structure.
 
-## Licensing
+## Use and rights
 
-The original repository contained an MIT license notice attributed to
-**Sofia Sannino**. A verbatim copy is preserved at:
+This repository is published for academic documentation and portfolio
+presentation. It is not presented as an open-source release.
 
-`LICENSES/MIT-original-repository.txt`
+Course-provided starter material is included with permission for this academic
+and portfolio purpose and remains subject to any applicable course or
+institutional terms.
 
-That license remains applicable to material that it validly covered in the
-original repository. This portfolio copy does not attempt to extend that
-license to course-provided material, the individual report, or selected
-figures where the necessary rights are not held.
-
-Course-provided starter material is included with permission for academic
-documentation and portfolio presentation and remains subject to any original
-course or institutional terms.
-
-The report and selected figures are included for academic documentation and
-portfolio presentation. Unless otherwise stated by the relevant rights holder,
-they are not offered under the preserved MIT license.
-
-No single license is asserted for this repository as a whole.
+The collaborative code, individual report, and selected figures remain
+attributed to their respective authors and other relevant rights holders.
+This portfolio copy does not grant additional permission to reuse,
+redistribute, modify, sublicense, or relicense the contents, except where
+permitted by applicable law or authorized separately by the relevant rights
+holders.
