@@ -1,6 +1,6 @@
 # Turbulence at Finite Reynolds Number and the Skeleton of Chaos
 
-Collaborative coursework completed for **ME-467 — Turbulence** at **EPFL**
+Collaborative coursework completed for **ME-467 Turbulence** at **EPFL**
 during the **Spring 2026 semester**, taught by **Prof. Tobias Schneider**.
 
 This repository studies two related aspects of turbulence and nonlinear
@@ -11,8 +11,8 @@ dynamics:
 2. the transition to chaos and the unstable periodic-orbit skeleton of the
    Kuramoto–Sivashinsky equation.
 
-This is a portfolio copy of the original collaborative repository maintained
-by **Sofia Sannino**. The original Git history has been preserved so that the
+This is a portfolio copy of the original collaborative repository.
+The original Git history has been preserved so that the
 development of the project and the authorship of individual commits remain
 visible.
 
@@ -175,12 +175,6 @@ The original collaborative repository was maintained by Sofia Sannino:
 This repository combines collaborative student work, course-provided starter
 material, an individual report, and selected portfolio figures. No single
 license is asserted for the repository as a whole.
-
-The verbatim MIT notice inherited from the original repository is preserved
-at
-[`LICENSES/MIT-original-repository.txt`](LICENSES/MIT-original-repository.txt).
-It remains applicable only to the material that it validly covered in the
-original repository.
 
 See [`NOTICE.md`](NOTICE.md) and [`LICENSES/README.md`](LICENSES/README.md)
 for provenance and licensing details.
